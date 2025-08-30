@@ -1,0 +1,51 @@
+
+Let the user manage students, assign grades, calculate averages on a console based application (CLI)
+
+Requirements:
+Your app should support these features:
+1. Add Student
+    - Prompt the user to input:
+        - Student id
+        - Student name
+    - Add the student into the system
+
+2. Assign Grade
+    - Choose student by ID/name
+    - Possibility of adding multiple grades
+    - Save it per student
+
+3. View All Students
+    - Show the list of students + their grades + average score
+
+4. Exit
+
+Hints:
+ - Student.java - Handle ids, names and grades
+ - StudentManager.java - Manage all students
+ - Main - For main method and the display menu
+
+
+
+
+1- Each student needs to have their unique ID.
+    - You can achieve this by having a simple if-else statement
+        OR
+    - You can achieve this by creating, assigning and increasing IDs automatically
+
+2- Assign (Add) grade to a student based on their name
+    - This means you may get several students as a result
+        - So, you should get several students, show them to the user,
+        - Let user select one of the students
+        - Add grade to that selected student
+
+
+
+
+
+
+
+
+
+
+
+

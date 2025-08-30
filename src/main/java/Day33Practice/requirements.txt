@@ -1,0 +1,19 @@
+A Hangman Game
+
+
+Requirements:
+
+- The word to guess must be hardcoded (e.g., "java", "car", etc.)
+- The game must show blanks ( _ ) for unguessed letters.
+- The user inputs one letter per turn
+- If the letter is correct, it fills in the blank(s)
+- If incorrect, the user loses one of their 5 total tries
+- The game ends, when:
+    - The word is fully guessed (win)
+    - The user runs out of tries (lose)
+- After each guess, show:
+    - The current word status (_a_a)
+    - Remaining number of tries
+- Use only basic Java features
+    - char[], Scanner, if/else, for/while
+- Code must be readable

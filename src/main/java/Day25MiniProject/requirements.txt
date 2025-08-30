@@ -1,0 +1,33 @@
+
+Create a console-based Inventory Billing System in Java that allows a shopkeeper to manage products and generate customer bills
+interactively.
+
+Requirements:
+Your app should support these features:
+1. Add New Product
+    - Prompt the user to input:
+        - Product name
+        - Price per unit
+        - Quantity in stock
+    - Add the product to the system
+
+2. List All Products
+    - Display all products in stock with
+        - Name
+        - Price
+        - Available quantity
+
+3. Create Bill (Buying Items)
+    - Let the user input product names and quantities
+    - Check for the availability
+        - If the item does not exist or not enough in stock, show error
+        - If available, add it to the bill
+    - Deduct the quantity from the inventory
+    - Show the total price at the end
+    - User can type "done" to finish the purchase
+
+Hints:
+ - Product class (for product details)
+ - InventoryManager (for managing the product list)
+ - BillingManager (for handling billing logic)
+ - Main (For main method and the display menu)

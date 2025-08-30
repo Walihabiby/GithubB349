@@ -1,0 +1,31 @@
+Day08 - StringManipulations03, End of the page
+
+Day09 - Loops02, End of the page
+---- DONE
+
+Day11 - You can create new classes for these homeworks.
+/*
+HW: Write the code that creates the multiplication table
+for the number given by the user and writes it to the console.
+
+    4
+    4x1 = 4
+    4x2 = 8
+    4x3 = 12
+    ...
+    4x10 = 40
+*/
+
+/*
+HW: Create a number-guessing game using do-while loop.
+Give user some amount of tries, when user fails, let user know.
+*/
+-- DONE
+
+Day 13 - Solve each question at MultiDimensionalArrays using For Each loop.
+Recommendations: Check Day09 and Day10.
+
+
+Day 18
+// HW: Create several StringBuilder texts, and print them in the right order
+
