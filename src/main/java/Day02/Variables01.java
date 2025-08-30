@@ -54,6 +54,17 @@ public class Variables01 {
         System.out.println("5"+3);
 
 
+        // Version 2
+
+        int d = 4;
+        int c= 5;
+
+        System.out.println(d+c);
+
+
+
+
+
 
 
     }
