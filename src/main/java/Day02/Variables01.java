@@ -61,6 +61,11 @@ public class Variables01 {
 
         System.out.println(d+c);
 
+        int f = 7;
+        int v= 9;
+
+        System.out.println(d+c);
+
 
 
 
